@@ -12,17 +12,22 @@ Making the ultimate library to replace them all... [XKCD](https://xkcd.com/927/)
 * support config-files
 * GUI-friendly
 
-## Instruments
-
-* Simple power supply
-* ...
-
 ## Architecture
 
 * instantiating objects
 * connections
 * base classes
 * configuration
+
+## API
+
+* [DC Power Supply](dc-pwr-supply)
+
+## Supported Instruments
+
+* Simple power supply
+* ...
+
 
 ## [Similar Libraries](similar-libraries)
 
