@@ -34,5 +34,6 @@ Making the ultimate library to replace them all... [XKCD](https://xkcd.com/927/)
 * InstrumentKit  [github](https://github.com/instrumentkit/InstrumentKit) [doc](https://instrumentkit.readthedocs.io/en/latest/index.html) [pypi](https://pypi.org/project/instrumentkit/)
 * LabToolkit [github](https://github.com/DavidLutton/LabToolkit)    [pypi](https://pypi.org/project/LabToolkit/)
 * py-lab-hal  [github](https://github.com/google/py-lab-hal) [pypi](https://pypi.org/project/py-lab-hal/)
+* python-ivi   [github](https://github.com/python-ivi/python-ivi)    [pypi](https://pypi.org/project/python-ivi/)  [doc](http://alexforencich.com/wiki/en/python-ivi/start)
 
 
