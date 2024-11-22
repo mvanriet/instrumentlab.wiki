@@ -1,7 +1,32 @@
 
 ## Base API
 
-adsfadfadfasdf
+A `DcPwrSupply` has several outputs, which are subsystems of type `DcPwrOutput`.  There is also typically a global enable.  Readback of voltage, current (and power) is done using a member `read`.
+
+A specific class `SimpleDcPwrSupply`is made for power supplies with only a single output.  They don't have an `outputs` member, but implement all the features of `DcPwrOutput` directly.
+
+### DcPwrSupply
+
+| Property/Method  | Description |
+| ------------- | ------------- |
+| outputs[] | List of outputs, 0-based. |
+| enabled | Global enable/disable for outputs |
+| enable() | shorthand for enabled=False |
+| disable() | shorthand for enabled=True |
+
+### DcPwrOutput
+
+| Property/Method  | Description |
+| ------------- | ------------- |
+| enabled | enable/disable output |
+| enable() | shorthand for enabled=False |
+| disable() | shorthand for enabled=True |
+| voltage | output voltage |
+| current | maximum current |
+| power   | maximum power <br /> Not all supplies support this |
+| read.voltage | actual voltage (RO) |
+| read.current | actual current (RO) |
+| read.power  | actual power (RO) |
 
 
 ## Comparison with IVI
@@ -21,7 +46,7 @@ Following methods/properties apply for each `output` :
 | CurrentLimitBehavior | Current Limit Behavior | TBD |
 | Enabled :heavy_check_mark: | Output enabled or not ? | output[].enabled |
 | Measure() :heavy_check_mark: | Return actual current or voltage| channel[].read |
-| Name :x: | User defined name for channel | Not supported |
+| Name :bulb: | User defined name for channel | TBD |
 | OvpEnabled  | OVP Enabled  | TBD |
 | OvpLimit | OVP Limit  | TBD |
 | QueryCurrentLimitMax() | Get max current for a particular voltage level | TBD |
