@@ -28,6 +28,23 @@ A specific class `SimpleDcPwrSupply`is made for power supplies with only a singl
 | read.current | actual current (RO) |
 | read.power  | actual power (RO) |
 
+## Example
+
+```python
+from instrumentlab.korad import KA3005P
+
+psu = KA3005P("psu", "COM1")
+
+psu.voltage = 12
+psu.current = 1.5
+psu.enabled = True
+
+time.sleep(1)
+print(psu.read.voltage, psu.read.current)
+
+time.sleep(1)
+psu.disable()
+```
 
 ## Comparison with IVI
 
