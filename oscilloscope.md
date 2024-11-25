@@ -1,4 +1,20 @@
+## Base API
 
+### Oscilloscope
+
+| Property/Method  | Description |
+| ------------- | ------------- |
+| channels[] | List of channels, 0-based. |
+| trigger| Trigger subsystem |
+
+### OscilloscopeChannel
+
+| Property/Method  | Description |
+| ------------- | ------------- |
+| enabled | Show/hide channel |
+
+
+## Example
 
 
 ## Comparison with IVI
@@ -21,7 +37,7 @@ IVI defines several subsystems for a scope
 | TimePerRecord  | Time Per Record | TBD |
 | Type |  Type | TBD |
 
-## Channels
+### Channels
 
 | Property/Method | Description | Equivalent |
 | ------------- | ------------- | ----- |
@@ -45,7 +61,7 @@ IVI defines several subsystems for a scope
 | &#x2022; ReadWaveformMeasurement() | Read Waveform Measurement | TBD |
 | &#x2022; ReadWaveformMinMax() | Read Min Max Waveform | TBD |
 
-## Measurement
+### Measurement
 
 | Property/Method | Description | Equivalent |
 | ------------- | ------------- | ----- |
@@ -55,7 +71,7 @@ IVI defines several subsystems for a scope
 | Initiate() | Initiate Acquisition | TBD |
 | Status() | Acquisition Status | TBD |
 
-## ReferenceLevel
+### ReferenceLevel
 
 | Property/Method | Description | Equivalent |
 | ------------- | ------------- | ----- |
@@ -64,7 +80,7 @@ IVI defines several subsystems for a scope
 | Low  | Low Reference Level | TBD |
 | Middle  | Middle Reference Level | TBD |
 
-## Trigger
+### Trigger
 
 | Property/Method | Description | Equivalent |
 | ------------- | ------------- | ----- |
