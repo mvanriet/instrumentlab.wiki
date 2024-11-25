@@ -4,7 +4,7 @@ Making the ultimate library to replace them all... [XKCD](https://xkcd.com/927/)
 
 ## [Goals](goals)
 
-easy to use - Pythonic API - basic API - easy to extend - thread-safe - support config-files - GUI-friendly
+[Easy to use](goals#easy-to-use) - [Pythonic API](goals#pythonic-api) - [Common Basic API](goals#common-basic-api) - [Easy to Extend](goals#easy-to-extend) - [Thread-Safe](goals#thread-safe) - [Support Configuration Files](goals#support-configuration-files) - [GUI-Friendly](goals#gui-friendly)
 
 ## Architecture
 
