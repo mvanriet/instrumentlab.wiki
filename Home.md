@@ -17,6 +17,7 @@ Making the ultimate library to replace them all... [XKCD](https://xkcd.com/927/)
 
 * [DC Power Supply](dc-pwr-supply)
 * [Oscilloscope](oscilloscope)
+* [Multimeter](multimeter)
 
 ## Supported Instruments
 
